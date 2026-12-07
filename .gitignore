@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+
+# Saidas geradas pelos scripts
+resultados/
+
+# API legada do CoppeliaSim (terceiros): copie da instalacao local.
+# Veja libs/coppelia_api_legada/README.md
+libs/coppelia_api_legada/*
+!libs/coppelia_api_legada/README.md
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.log

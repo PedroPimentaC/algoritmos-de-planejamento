@@ -1,0 +1,36 @@
+name: Relato de erro
+description: Um script falha ou produz um resultado incorreto
+labels: ["bug"]
+body:
+  - type: input
+    id: script
+    attributes:
+      label: Script ou módulo afetado
+      placeholder: src/planejadores/rrt_estrela.py
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que acontece
+      description: Descreva o comportamento observado e o esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir
+      description: Comando executado, mapa ou cena usados, parâmetros alterados.
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: Mensagem de erro
+      render: shell
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Sistema operacional, versão do Python e do CoppeliaSim.
+      placeholder: Windows 11, Python 3.12, CoppeliaSim 4.x
