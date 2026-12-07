@@ -1,0 +1,21 @@
+name: Melhoria ou nova funcionalidade
+description: Proposta de algoritmo, experimento ou ajuste de organização
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que deve passar a existir ou mudar.
+    validations:
+      required: true
+  - type: textarea
+    id: motivacao
+    attributes:
+      label: Motivação
+      description: Qual problema da pesquisa ou do código isso resolve.
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências
+      description: Artigos, capítulos ou implementações relacionadas.

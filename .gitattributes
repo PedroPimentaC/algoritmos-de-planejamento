@@ -1,0 +1,12 @@
+# Normaliza finais de linha: texto em LF no repositorio
+* text=auto
+*.py  text eol=lf
+*.md  text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+
+# Binarios: nunca converter nem comparar como texto
+*.ttt binary
+*.png binary
+*.dll binary

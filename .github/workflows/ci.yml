@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verificacao:
+    name: Lint e compilação
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter o código
+        uses: actions/checkout@v4
+
+      - name: Configurar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar o ruff
+        run: pip install ruff
+
+      - name: Lint (erros de sintaxe e de execução)
+        run: ruff check src
+
+      - name: Compilar todos os scripts
+        run: python -m compileall -q src
